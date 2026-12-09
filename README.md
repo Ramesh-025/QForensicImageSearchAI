@@ -28,16 +28,17 @@ The smoke test checks the pipeline with geometric shapes and a reduced model. Us
 ## Project Structure
 
 ```text
+## Project Structure
+
 QForensicImageSearchAI/
-├── README.md           
+├── tests/
+│   └── test_core.py    
+├── data.py             
 ├── main.py             
 ├── model.py            
-├── data.py             
-├── prepare.py         
-├── requirements.txt   
-├── configs/           
-└── tests/
-    └── test_core.py   
+├── prepare.py          
+├── requirements.txt    
+└── README.md           
 ```
 
 ## Datasets and Preparation
