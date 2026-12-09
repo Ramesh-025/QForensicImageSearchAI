@@ -25,16 +25,20 @@ python -m unittest discover -s tests
 
 The smoke test checks the pipeline with geometric shapes and a reduced model. Use the evaluation command below to measure retrieval performance on a benchmark dataset.
 
-## Repository Structure
+## Project Structure
 
-| Path | Purpose |
-| --- | --- |
-| `main.py` | Command-line interface for training, evaluation, robustness testing, indexing, and retrieval |
-| `model.py` | Classical and quantum model components |
-| `data.py` | Manifest loading, image preprocessing, and corruption transforms |
-| `prepare.py` | Dataset preparation |
-| `requirements.txt` | Python dependencies |
-| `tests/` | Automated tests |
+```text
+QForensicImageSearchAI/
+├── README.md           
+├── main.py             
+├── model.py            
+├── data.py             
+├── prepare.py         
+├── requirements.txt   
+├── configs/           
+└── tests/
+    └── test_core.py   
+```
 
 ## Datasets and Preparation
 
