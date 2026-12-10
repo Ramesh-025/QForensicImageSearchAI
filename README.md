@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1489653819.svg)](https://doi.org/10.5281/zenodo.25036428)
 # QForensicImageSearchAI
 
 A Quantum–AI Framework for Content-Based Retrieval in Digital Forensics and Crime Scene Analysis
